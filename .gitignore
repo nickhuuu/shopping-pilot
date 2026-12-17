@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# 环境变量（含密钥，禁止提交）
+.env
+
+# Claude Code
+.claude/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 会话持久化文件
+app/sessions/
+
+# 部署产物
+deploy/
+
+app/evaluation/runs/
+# 评估报告
+app/evaluation/report.json
+
+develop_docs/
+
+
+
+# AI 工具缓存与临时日志（2026-09-16 重建基线时补充）
+.codegraph/
+.cursor/
+_e2e.log
+_retest.log
+.workbuddy/tmp/
+.workbuddy
+
+# 个人工作笔记（2026-10-08 公开仓库前清理：文件保留本地，不再提交）
+待办任务.md
+_tmp_*.py
+_cleanup_backup/
+report/
+sql/
+test.py
+wtest.py
+_tmp_measure_saving.py
+demo/
+.pytest_*/
+tests/*
+!tests/test_production_tracing.py
+!tests/test_agent_tracing.py
+!tests/test_chat_tracing.py
+!tests/test_public_text.py
+!tests/test_action_repo.py
+
+项目学习文档/
+
+app/evaluation/runs_*/
+.dsh-promptet-setting/
+.dsh-prompt-setting/
